@@ -1,0 +1,14 @@
+{
+  "name": "Obscura Token List",
+  "logoURI": "https://raw.githubusercontent.com/fabryDev79/obs-token/main/obscura-logo.png",
+  "tokens": [
+    {
+      "chainId": 11155111,
+      "address": "0x477F2f6cb55feFE603bA3B24c79880A6B6CA8f54",
+      "name": "Obscura",
+      "symbol": "OBS",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/fabryDev79/obs-token/main/obscura-logo.png"
+    }
+  ]
+}
